@@ -1,0 +1,133 @@
+.landing-hero {
+  position: relative;
+  padding: var(--space-4xl) 0 var(--space-3xl);
+  overflow: hidden;
+}
+
+.landing-hero-content {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.landing-badge {
+  margin-bottom: var(--space-lg);
+}
+
+.landing-title {
+  margin-bottom: var(--space-lg);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.landing-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: var(--space-2xl);
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.landing-cta-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.landing-shortener-wrap {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* Decorative orbs */
+.landing-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.landing-orb--1 {
+  width: 400px;
+  height: 400px;
+  background: rgba(124, 58, 237, 0.12);
+  top: -100px;
+  left: -100px;
+}
+
+.landing-orb--2 {
+  width: 350px;
+  height: 350px;
+  background: rgba(6, 182, 212, 0.1);
+  bottom: -100px;
+  right: -50px;
+}
+
+/* Features */
+.landing-features {
+  padding: var(--space-3xl) 0;
+}
+
+.landing-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-xl);
+}
+
+.landing-feature-card {
+  padding: var(--space-2xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.landing-feature-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: var(--gradient-card);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-violet);
+}
+
+.landing-feature-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.landing-feature-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* CTA Section */
+.landing-cta-section {
+  padding: var(--space-2xl) 0 var(--space-4xl);
+}
+
+.landing-cta-banner {
+  text-align: center;
+  padding: var(--space-3xl);
+  background: var(--gradient-card);
+}
+
+.landing-cta-text {
+  color: var(--text-secondary);
+  margin: var(--space-sm) 0 var(--space-xl);
+}
+
+@media (max-width: 600px) {
+  .landing-hero {
+    padding: var(--space-2xl) 0;
+  }
+}

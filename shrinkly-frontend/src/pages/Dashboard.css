@@ -1,0 +1,122 @@
+.dashboard {
+  padding-top: calc(80px + var(--space-xl));
+  padding-bottom: var(--space-3xl);
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+  flex-wrap: wrap;
+}
+
+.dashboard-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 1.75rem;
+  margin-bottom: var(--space-xs);
+}
+
+.dashboard-title-icon {
+  color: var(--accent-violet);
+}
+
+.dashboard-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.dashboard-stats {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.dashboard-stat {
+  padding: var(--space-md) var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 100px;
+}
+
+.dashboard-stat-number {
+  font-size: 1.75rem;
+  font-weight: 800;
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dashboard-stat-label {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+/* URL List */
+.dashboard-urls {
+  margin-top: var(--space-2xl);
+}
+
+.dashboard-section-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: var(--space-lg);
+}
+
+.dashboard-url-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* Empty State */
+.dashboard-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-3xl);
+  gap: var(--space-md);
+}
+
+.dashboard-empty-icon {
+  color: var(--text-tertiary);
+}
+
+.dashboard-empty h3 {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.dashboard-empty p {
+  font-size: 0.9rem;
+  color: var(--text-tertiary);
+}
+
+.dashboard-loading {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-3xl);
+}
+
+@media (max-width: 600px) {
+  .dashboard-header {
+    flex-direction: column;
+  }
+
+  .dashboard-stats {
+    width: 100%;
+  }
+
+  .dashboard-stat {
+    flex: 1;
+  }
+}
